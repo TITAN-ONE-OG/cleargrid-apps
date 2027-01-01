@@ -39,10 +39,4 @@ Fast, zero-bloat JSON APIs built over official UK Government public registers (O
 | **4. UK Charity Commission Register** | 170,000+ live UK charities, contacts, financials & Gift Aid | https://uk-charity-commission-api.titan-one-uk.workers.dev |
 | **5. UK Property Auctions Feed** | 6 major UK houses (Savills, Allsop, Eddisons, Bond Wolfe, Clive Emson, AHUK) | https://uk-property-auctions-api.titan-one-uk.workers.dev |
 
----
-
-## ClearGrid Press — True Large-Print Logic Puzzle Books (Amazon)
-One giant verified-unique puzzle per page with crisp print and full back-of-book solutions:
-- *Large-Print Bridges (Hashi): Bumper 200-Puzzle Edition* · *Large-Print Binary Logic (Takuzu/Binairo): Bumper 200-Puzzle Edition* · *Large-Print Futoshiki: Volume 1* · *Large-Print Kakuro: Volume 1*
-
 Support: `support.titanone.uk@gmail.com`
